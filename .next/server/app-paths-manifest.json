@@ -1,0 +1,11 @@
+{
+  "/not-found": "app/not-found.js",
+  "/(site)/blog/[slug]/page": "app/(site)/blog/[slug]/page.js",
+  "/(site)/about/page": "app/(site)/about/page.js",
+  "/(site)/portfolio/page": "app/(site)/portfolio/page.js",
+  "/(site)/page": "app/(site)/page.js",
+  "/(site)/services/page": "app/(site)/services/page.js",
+  "/(site)/blog/page": "app/(site)/blog/page.js",
+  "/(site)/testimonials/page": "app/(site)/testimonials/page.js",
+  "/(site)/contact/page": "app/(site)/contact/page.js"
+}
