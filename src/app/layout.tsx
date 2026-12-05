@@ -5,6 +5,10 @@ import MaintenanceGuard from '@/components/MaintenanceGuard'
 export const metadata: Metadata = {
   title: 'Indian Soft Solution - Enterprise IT & Software Solutions',
   description: 'Professional full-stack corporate website and admin dashboard',
+  icons: {
+    icon: '/favicon.ico',
+    shortcut: '/favicon.ico',
+  },
 }
 
 export default function RootLayout({
